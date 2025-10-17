@@ -1,7 +1,13 @@
+<<<<<<< HEAD
 # Complex Numbers in Dart
 A robust, dependency-free library for working with complex numbers in Dart and Flutter. It supports *Cartesian, Polar/Exponential* forms, fundamental arithmetic, powers, roots, and essential transcendental functions.
 
 
+=======
+# Complex_Number_dart
+A robust, dependency-free library for working with complex numbers in Dart and Flutter. It supports *Cartesian, Polar/Exponential* forms, fundamental arithmetic, powers, roots, and essential transcendental functions.
+
+>>>>>>> dfea439277af7c1a73029d558a7213be2c3aed95
 ## Features
 The core Complex class stores a number z=a+bi and pre-calculates its key properties for efficient operations:
 
